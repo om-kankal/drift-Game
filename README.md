@@ -1,0 +1,5 @@
+- Music and sounds: everything is synthesized in code, with no sound files to download.
+- Traffic: cars, vans and bikes, both same-way and oncoming. They brake for each other.
+- Crash effects: a real collision with impulse and spin, plus sparks, debris, smoke, a red flash, camera shake and slow-mo on big hits.
+- Road lanes: it randomly switches between 4 and 2 lanes with a smooth taper.
+- Day and night: a full cycle takes about 170 seconds.
